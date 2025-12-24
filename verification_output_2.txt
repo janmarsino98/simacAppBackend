@@ -1,0 +1,27 @@
+[dotenv@17.2.3] injecting env (13) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+--- Verificación de Contentful ---
+Space ID: 13qqs8acv14k
+Token (primeros 10 chars): CFPAT-4_xN...
+
+Intentando conectar con Contentful...
+
+❌ ERROR CRÍTICO:
+{
+  "status": 401,
+  "statusText": "",
+  "message": "The access token you sent does not have access to the requested resource",
+  "details": {},
+  "request": {
+    "url": "/spaces/13qqs8acv14k",
+    "headers": {
+      "Accept": "application/json, text/plain, */*",
+      "Content-Type": "application/vnd.contentful.management.v1+json",
+      "X-Contentful-User-Agent": "sdk contentful-management.js/0.0.0-determined-by-semantic-release; platform node.js/v20.14.0; os Windows/v20.14.0;",
+      "Authorization": "Bearer ...g1zIY",
+      "User-Agent": "axios/1.13.2",
+      "Accept-Encoding": "gzip, compress, deflate, br"
+    },
+    "method": "get"
+  },
+  "requestId": "120a381d-dcf8-40c0-95af-21c65fecb439"
+}

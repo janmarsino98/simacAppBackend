@@ -1,0 +1,29 @@
+[dotenv@17.2.3] injecting env (13) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+--- Verificación de Contentful ---
+Space ID: 13qqs8acv14k
+Token starts with: CFPAT-4_xN...
+
+1. Verificando acceso general (getSpaces)...
+✅ Éxito. Tienes acceso a 0 espacios.
+
+2. Verificando acceso al espacio específico (13qqs8acv14k)...
+❌ Falló getSpace("13qqs8acv14k"): El token no tiene acceso a este ID de espacio.
+Error: {
+  "status": 401,
+  "statusText": "",
+  "message": "The access token you sent does not have access to the requested resource",
+  "details": {},
+  "request": {
+    "url": "/spaces/13qqs8acv14k",
+    "headers": {
+      "Accept": "application/json, text/plain, */*",
+      "Content-Type": "application/vnd.contentful.management.v1+json",
+      "X-Contentful-User-Agent": "sdk contentful-management.js/0.0.0-determined-by-semantic-release; platform node.js/v20.14.0; os Windows/v20.14.0;",
+      "Authorization": "Bearer ...g1zIY",
+      "User-Agent": "axios/1.13.2",
+      "Accept-Encoding": "gzip, compress, deflate, br"
+    },
+    "method": "get"
+  },
+  "requestId": "6670ede5-b24a-4ea7-9843-0363dbfb6537"
+}
